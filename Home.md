@@ -12,10 +12,10 @@ Welcome to the subread wiki!
 
 step | time in seconds | TODO
 ----|----|----
-fastq I/O  | 15 | read by line is time consuming, considering binary blocks, need to reformat .fastq file
-Coding| 11 | reverse complement
-hashtab lookup | 30s | ...
-basket sorting | 10s | ...
+fastq I/O  | 15 | read-by-line is time consuming, considering binary blocks, need to reformat .fastq file
+Coding| 11 | ... < 3s in 4 threads
+hashtab lookup | 30s | ... <10s in 4-threas mode
+basket sorting | 10s | ... dito
 novel SNV/smallInDel searching | <10s | todo
 large InDel/translocation searching | <10s | todo
 

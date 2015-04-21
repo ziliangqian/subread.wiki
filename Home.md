@@ -2,9 +2,11 @@ Welcome to the subread wiki!
 
 <h1>Shoot for high performance reads mapping and SNV calling.</h1>
 <h2>Targeted performance</h2>
-<li> <=60s, for a single RNASeq/WES searching human genome, on personal PC and mobile devices. </li>
-<li> <=8G memory footprint. </li>
-<li> SNV/InDel/Translocation calling done when doing reads mapping. </li>
+<li> 1, <b>one-click will get all</b> mode: SNV/InDel/Translocation calling done when doing reads mapping. </li>
+<li> 2, <b>high-throughput</b>: processing >=100 samples on a common workstation used by most HCPs. </li>
+<li> 3, <b>real-time analyses</b>: <=60s, for a single RNASeq/WES searching human genome. </li>
+<li> 4, <b>most people can play it</b>:  make it run on personal PC and mobile devices, <=8G memory footprint. </li>
+
 <h2>Current status</h2>
 1M reads x 200bp (1/10 of the RNASeq or WES data) searching on chr1 (260M, 1/10 of whole hg) <br>
 
